@@ -123,7 +123,7 @@ export default function LandingPage() {
         <section className="pricing-section reveal">
           <div className="pricing-card glass">
             <h2>Ready to transform your retail operations?</h2>
-            <p>Join hundreds of businesses scaling with NexusPOS today.</p>
+            <p>Create your account and set up your first till.</p>
             <button className="hero-btn-primary mx-auto" onClick={handleCTA} style={{ marginTop: '32px' }}>Get Started Now <ArrowRight size={20}/></button>
           </div>
         </section>
